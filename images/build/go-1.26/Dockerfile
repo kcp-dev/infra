@@ -9,13 +9,13 @@ ENV KUBECTL_VERSION=1.33.8 \
     KIND_VERSION=0.30.0 \
     # the Helm version installed into this image.
     # https://github.com/helm/helm/releases
-    HELM_VERSION=4.1.3 \
+    HELM_VERSION=4.1.4 \
     # the kubeconform version installed into this image.
     # https://github.com/yannh/kubeconform/releases
     KUBECONFORM_VERSION=0.7.0 \
     # the Protokol version installed into this image.
     # https://codeberg.org/xrstf/protokol/releases
-    PROTOKOL_VERSION=0.7.4
+    PROTOKOL_VERSION=0.7.5
 
 WORKDIR /tmp
 
